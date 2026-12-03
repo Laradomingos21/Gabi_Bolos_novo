@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio | Gabi Bolos</title>
+    <meta name="description" content="Recheios, tamanhos e valores dos bolos da Gabi Bolos.">
+    <script>try{if(localStorage.getItem('tema')==='escuro')document.documentElement.classList.add('dark')}catch(e){};document.documentElement.classList.add('js')</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web/src/regular/style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="Menu-wrap" id="topo">
+        <div class="Menu wrap">
+            <a class="logo" href="index.html" aria-label="Gabi Bolos, página inicial">
+                <img src="Imagens/logo-clara.png" alt="Gabi Bolos" class="cupcake logo-clara">
+                <img src="Imagens/logo-escura.png" alt="Gabi Bolos" class="cupcake logo-escura">
+            </a>
+            <nav class="nav" id="nav">
+                <a href="index.html">Início</a>
+                <a href="cardapio.html" class="atual">Cardápio</a>
+                <a href="bolos.html">Bolos</a>
+                <a href="#contato">Contato</a>
+                <a class="botao2 nav-cta" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer">Fazer pedido</a>
+            </nav>
+            <div class="pedido">
+                <button id="theme-toggle" aria-label="Alternar tema" class="toggle-tema">
+                    <i class="ph ph-sun icone-sol"></i>
+                    <i class="ph ph-moon icone-lua"></i>
+                </button>
+                <a class="botao2" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer">Fazer pedido</a>
+            </div>
+            <button class="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">☰</button>
+        </div>
+    </header>
+
+    <section class="page-head">
+        <div class="wrap">
+            <h2 class="diferencial">Cardápio <span>artesanal</span></h2>
+            <p class="qualidade">Recheios, tamanhos e valores para o seu bolo.</p>
+        </div>
+    </section>
+
+    <section id="tamanhos" class="secao">
+        <div class="wrap">
+            <div class="tabelas-linha">
+                <div class="cardapio-card rv">
+                    <div class="cardapio-header"><h3>Recheios Especiais</h3></div>
+                    <ul class="cardapio-lista">
+                    <li>Ninho</li>
+                    <li>Mousse de Chocolate</li>
+                    <li>Mousse de Maracujá</li>
+                    <li>Mousse de Morango</li>
+                    <li>Ouro Branco</li>
+                    <li>Bis</li>
+                    <li>Sonho de Valsa</li>
+                    <li>Nozes</li>
+                    </ul>
+                </div>
+                <div class="cardapio-card rv">
+                    <div class="cardapio-header"><h3>Recheios Clássicos</h3></div>
+                    <ul class="cardapio-lista">
+                    <li>Brigadeirão</li>
+                    <li>Floresta Branca</li>
+                    <li>Prestígio</li>
+                    <li>Limão Suíço</li>
+                    <li>Gelado (abacaxi, pêssego e morango)</li>
+                    <li>Mármore (ameixa, abacaxi, cocada e nozes)</li>
+                    </ul>
+                </div>
+                <div class="cardapio-card rv">
+                    <div class="cardapio-header"><h3>Tamanhos e Valores</h3></div>
+                    <div class="cardapio-precos">
+                    <div class="linha-preco"><span class="numero">N3</span><span class="tamanho">25 Pedaços</span><span class="valor">R$ 100,00</span></div>
+                    <div class="linha-preco"><span class="numero">N4</span><span class="tamanho">40 Pedaços</span><span class="valor">R$ 150,00</span></div>
+                    <div class="linha-preco"><span class="numero">N5</span><span class="tamanho">50 Pedaços</span><span class="valor">R$ 210,00</span></div>
+                    <div class="linha-preco"><span class="numero">N6</span><span class="tamanho">80 Pedaços</span><span class="valor">R$ 270,00</span></div>
+                    <div class="linha-preco"><span class="numero">N7</span><span class="tamanho">100 Pedaços</span><span class="valor">R$ 340,00</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="band" id="encomenda">
+        <div class="wrap">
+            <div class="kicker">Sua próxima celebração</div>
+            <h2>Vamos criar um bolo <span>feito para você?</span></h2>
+            <p>Gostou de algum sabor? Faça sua encomenda pelo WhatsApp.</p>
+            <a class="botao-link" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i> Fazer pedido</a>
+        </div>
+    </section>
+
+    <footer class="rodape" id="contato">
+        <div class="wrap">
+            <div class="rodape-cols">
+                <div>
+                    <h3>Gabi Bolos</h3>
+                    <p>Bolos e doces feitos à mão, com dedicação e muito carinho.</p>
+                </div>
+                <div>
+                    <h4>Navegação</h4>
+                    <a href="index.html">Início</a>
+                    <a href="cardapio.html">Cardápio</a>
+                    <a href="bolos.html">Bolos</a>
+                </div>
+                <div>
+                    <h4>Contato</h4>
+                    <a class="botao-link" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i> Fale pelo WhatsApp</a>
+                </div>
+            </div>
+            <small>&copy; 2026 Gabi Bolos</small>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

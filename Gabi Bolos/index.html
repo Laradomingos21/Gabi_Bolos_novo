@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabi Bolos | Bolos e doces feitos à mão</title>
+    <meta name="description" content="Bolos e doces artesanais feitos à mão, com dedicação e muito carinho. Faça sua encomenda pelo WhatsApp.">
+    <script>try{if(localStorage.getItem('tema')==='escuro')document.documentElement.classList.add('dark')}catch(e){};document.documentElement.classList.add('js')</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web/src/regular/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="Menu-wrap" id="topo">
+        <div class="Menu wrap">
+            <a class="logo" href="index.html" aria-label="Gabi Bolos, página inicial">
+                <img src="Imagens/LogotipoEleganteGabiBolos_transparente_menor.png" alt="Gabi Bolos" class="cupcake logo-clara">
+                <img src="Imagens/LogotipoEleganteGabiBolos_modo_escuro_transparente.png" alt="Gabi Bolos" class="cupcake logo-escura">
+            </a>
+            <nav class="nav" id="nav">
+                <a href="index.html" class="atual">Início</a>
+                <a href="cardapio.html">Cardápio</a>
+                <a href="bolos.html">Bolos</a>
+                <a href="#contato">Contato</a>
+                <a class="botao2 nav-cta" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer">Fazer pedido</a>
+            </nav>
+            <div class="pedido">
+                <button id="theme-toggle" aria-label="Alternar tema" class="toggle-tema">
+                    <i class="ph ph-sun icone-sol"></i>
+                    <i class="ph ph-moon icone-lua"></i>
+                </button>
+                <a class="botao2" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer">Fazer pedido</a>
+            </div>
+            <button class="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">☰</button>
+        </div>
+    </header>
+
+    <main class="main-inicio">
+        <section id="inicio" class="hero" aria-label="Apresentação da Gabi Bolos">
+            <div id="myCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="6500">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                <div class="carousel-item s1 active">
+                    <div class="banner-in wrap">
+                        <div class="banner-legenda">
+                            <h5>Bolos e doces</h5>
+                            <h2>Transformando momentos especiais em sabores <span>inesquecíveis</span></h2>
+                            <p>Cada sobremesa é feita à mão com dedicação, atenção e muito carinho.</p>
+                            <div class="botoes"><a class="botao-link" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i> Fazer pedido</a><a class="botao-texto" href="cardapio.html">Ver cardápio</a></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item s2">
+                    <div class="banner-in wrap">
+                        <div class="banner-legenda">
+                            <h5>Bolos personalizados</h5>
+                            <h2>Sério no sabor, <span>divertido na comemoração.</span></h2>
+                            <p>Os bolos mais incríveis para os seus dias mais felizes!</p>
+                            <div class="botoes"><a class="botao-link" href="bolos.html">Ver bolos</a></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item s3">
+                    <div class="banner-in wrap">
+                        <div class="banner-legenda">
+                            <h5>Feito com carinho</h5>
+                            <h2>Cada fatia com um toque de <span>afeto</span></h2>
+                            <p>Receitas artesanais para adoçar o seu dia. Faça sua encomenda e surpreenda quem você ama.</p>
+                            <div class="botoes"><a class="botao-link" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i> Encomendar</a></div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Próximo</span>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <section class="secao" id="sobre">
+        <div class="wrap sobre">
+            <div class="photo rv" role="img" aria-label="Bolo de chocolate com morangos da Gabi Bolos"><div class="note"><small>Nossa essência</small>receitas que guardam afeto</div></div>
+            <div class="rv">
+                <div class="kicker">Sobre nós</div>
+                <h2>Um pequeno ateliê para grandes <span>momentos especiais.</span></h2>
+                <p>Na Gabi Bolos, cada receita nasce de um cuidado genuíno. Do primeiro ingrediente ao último detalhe da decoração, tudo é preparado em pequenos lotes, com tempo, técnica e sensibilidade.</p>
+                <p>Acreditamos que um bolo pode marcar o começo de uma história, reunir quem amamos e transformar um encontro simples em memória.</p>
+                <div class="pills"><div><b>Artesanal</b><span>Produção cuidadosa</span></div><div><b>Afetivo</b><span>Receitas com história</span></div><div><b>Autoral</b><span>Detalhes só seus</span></div></div>
+            </div>
+        </div>
+    </section>
+    <section class="secao" style="padding-top:0">
+        <div class="wrap">
+            <div class="titulo-secao rv"><span class="linha"></span><span class="coracao"><i class="bi bi-heart-fill"></i></span><span class="linha"></span></div>
+            <h2 class="diferencial rv">Por que escolher a Gabi Bolos?</h2>
+            <p class="qualidade rv">Qualidade e carinho em cada detalhe.</p>
+            <div class="cards-container">
+                <article class="producao rv">
+                    <div class="icone"><img src="Imagens/mistura.png" alt=""></div>
+                    <h3>Produção</h3>
+                    <p>Da massa à cobertura, preparamos tudo com carinho para alegrar o seu dia.</p>
+                </article>
+                <article class="producao rv">
+                    <div class="icone"><img src="Imagens/morango.png" alt=""></div>
+                    <h3>Receitas exclusivas</h3>
+                    <p>Receitas únicas feitas para você se apaixonar logo na primeira mordida.</p>
+                </article>
+                <article class="producao rv">
+                    <div class="icone"><img src="Imagens/bolinho.png" alt=""></div>
+                    <h3>Bolos personalizados</h3>
+                    <p>Independente da ocasião, criamos a sobremesa ideal para seu momento especial.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+    <section class="secao menu" id="bolos-lista">
+        <div class="wrap">
+            <div class="kicker rv">Escolha seu favorito</div>
+            <h2 class="rv">Nossos bolos <span>artesanais</span></h2>
+            <p class="lead rv">Sabores preparados para tornar o cotidiano e as grandes celebrações ainda mais especiais.</p>
+            <div class="tabs" id="tabs">
+                <button class="on" data-f="all">Todos</button><button data-f="trad">Tradicionais</button><button data-f="esp">Especiais</button><button data-f="com">Comemorações</button>
+            </div>
+            <div class="grid" id="grid">
+                <article class="card rv" data-c="esp"><div class="im"><img src="Imagens/card-drip.jpg" alt="Bolo rosa com ganache de chocolate, morangos e brigadeiros" loading="lazy"><span>Especiais</span></div><div class="tx"><div><h3>Drip cake de morango e brigadeiro</h3><p>Sob encomenda</p></div><a href="https://wa.me/5519994689917?text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%3A%20Drip%20cake%20de%20morango%20e%20brigadeiro" target="_blank" rel="noopener noreferrer">Encomendar</a></div></article>
+                <article class="card rv" data-c="trad"><div class="im"><img src="Imagens/card-chocolate.jpg" alt="Bolo de chocolate com raspas e morangos sobre prato branco" loading="lazy"><span>Tradicionais</span></div><div class="tx"><div><h3>Bolo de chocolate com morangos</h3><p>Sob encomenda</p></div><a href="https://wa.me/5519994689917?text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%3A%20Bolo%20de%20chocolate%20com%20morangos" target="_blank" rel="noopener noreferrer">Encomendar</a></div></article>
+                <article class="card rv" data-c="esp"><div class="im"><img src="Imagens/card-limao.jpg" alt="Bolo de coroa com cobertura cremosa, amoras e limão" loading="lazy"><span>Especiais</span></div><div class="tx"><div><h3>Bolo de limão com amoras</h3><p>Sob encomenda</p></div><a href="https://wa.me/5519994689917?text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%3A%20Bolo%20de%20lim%C3%A3o%20com%20amoras" target="_blank" rel="noopener noreferrer">Encomendar</a></div></article>
+                <article class="card rv" data-c="esp"><div class="im"><img src="Imagens/frutinhas.jpeg" alt="Bolo com frutas e laço dourado" loading="lazy"><span>Especiais</span></div><div class="tx"><div><h3>Bolo de frutas com laço dourado</h3><p>Sob encomenda</p></div><a href="https://wa.me/5519994689917?text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%3A%20Bolo%20de%20frutas%20com%20la%C3%A7o%20dourado" target="_blank" rel="noopener noreferrer">Encomendar</a></div></article>
+                <article class="card rv" data-c="trad"><div class="im"><img src="Imagens/preto.jpeg" alt="Bolo de chocolate com raspas e morangos" loading="lazy"><span>Tradicionais</span></div><div class="tx"><div><h3>Bolo de chocolate com raspas</h3><p>Sob encomenda</p></div><a href="https://wa.me/5519994689917?text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%3A%20Bolo%20de%20chocolate%20com%20raspas" target="_blank" rel="noopener noreferrer">Encomendar</a></div></article>
+                <article class="card rv" data-c="trad"><div class="im"><img src="Imagens/branco.jpeg" alt="Bolo branco com morangos e raspas de chocolate branco" loading="lazy"><span>Tradicionais</span></div><div class="tx"><div><h3>Bolo branco com morangos</h3><p>Sob encomenda</p></div><a href="https://wa.me/5519994689917?text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%3A%20Bolo%20branco%20com%20morangos" target="_blank" rel="noopener noreferrer">Encomendar</a></div></article>
+                <article class="card rv" data-c="com"><div class="im"><img src="Imagens/capivara.jpeg" alt="Bolo de chocolate com tema de capivaras" loading="lazy"><span>Comemorações</span></div><div class="tx"><div><h3>Bolo personalizado de capivaras</h3><p>Sob encomenda</p></div><a href="https://wa.me/5519994689917?text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%3A%20Bolo%20personalizado%20de%20capivaras" target="_blank" rel="noopener noreferrer">Encomendar</a></div></article>
+                <article class="card rv" data-c="com"><div class="im"><img src="Imagens/brasil.jpeg" alt="Bolo decorado com a bandeira do Brasil" loading="lazy"><span>Comemorações</span></div><div class="tx"><div><h3>Bolo do Brasil</h3><p>Sob encomenda</p></div><a href="https://wa.me/5519994689917?text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%3A%20Bolo%20do%20Brasil" target="_blank" rel="noopener noreferrer">Encomendar</a></div></article>
+                <div class="empty" id="empty" hidden>Novidades dessa categoria em breve.</div>
+            </div>
+            <div class="ver-mais rv"><a class="botao-texto" href="bolos.html">Ver todos os bolos</a></div>
+        </div>
+    </section>
+    <section class="secao proc" id="processo">
+        <div class="wrap">
+            <div class="kicker rv">Encomendas</div>
+            <h2 class="rv">Do desejo à mesa, <span>sem complicação.</span></h2>
+            <p class="lead rv">Um processo simples e atencioso para que o seu bolo chegue exatamente como você imaginou.</p>
+            <div class="steps">
+                <div class="step rv"><b>01</b><h3>Escolha o sabor</h3><p>Explore o cardápio e escolha a receita que combina com a sua ocasião.</p></div>
+                <div class="step rv"><b>02</b><h3>Personalize os detalhes</h3><p>Conte o tamanho, o tema e os toques especiais. Cada encomenda é única.</p></div>
+                <div class="step rv"><b>03</b><h3>Receba com cuidado</h3><p>Preparamos tudo em pequenos lotes e combinamos a entrega com você.</p></div>
+            </div>
+        </div>
+    </section>
+    <section class="band" id="encomenda">
+        <div class="wrap">
+            <div class="kicker">Sua próxima celebração</div>
+            <h2>Vamos criar um bolo <span>feito para você?</span></h2>
+            <p>Entrega sob consulta: disponível mediante taxa, conforme a localização. Fale conosco para mais informações!</p>
+            <a class="botao-link" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i> Falar no WhatsApp</a>
+        </div>
+    </section>
+
+    <footer class="rodape" id="contato">
+        <div class="wrap">
+            <div class="rodape-cols">
+                <div>
+                    <h3>Gabi Bolos</h3>
+                    <p>Bolos e doces feitos à mão, com dedicação e muito carinho.</p>
+                </div>
+                <div>
+                    <h4>Navegação</h4>
+                    <a href="index.html">Início</a>
+                    <a href="cardapio.html">Cardápio</a>
+                    <a href="bolos.html">Bolos</a>
+                </div>
+                <div>
+                    <h4>Contato</h4>
+                    <a class="botao-link" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i> Fale pelo WhatsApp</a>
+                </div>
+            </div>
+            <small>&copy; 2026 Gabi Bolos</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

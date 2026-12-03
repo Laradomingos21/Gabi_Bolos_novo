@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolos | Gabi Bolos</title>
+    <meta name="description" content="Galeria de bolos e doces feitos pela Gabi Bolos.">
+    <script>try{if(localStorage.getItem('tema')==='escuro')document.documentElement.classList.add('dark')}catch(e){};document.documentElement.classList.add('js')</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web/src/regular/style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="Menu-wrap" id="topo">
+        <div class="Menu wrap">
+            <a class="logo" href="index.html" aria-label="Gabi Bolos, página inicial">
+                <img src="Imagens/logo-clara.png" alt="Gabi Bolos" class="cupcake logo-clara">
+                <img src="Imagens/logo-escura.png" alt="Gabi Bolos" class="cupcake logo-escura">
+            </a>
+            <nav class="nav" id="nav">
+                <a href="index.html">Início</a>
+                <a href="cardapio.html">Cardápio</a>
+                <a href="bolos.html" class="atual">Bolos</a>
+                <a href="#contato">Contato</a>
+                <a class="botao2 nav-cta" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer">Fazer pedido</a>
+            </nav>
+            <div class="pedido">
+                <button id="theme-toggle" aria-label="Alternar tema" class="toggle-tema">
+                    <i class="ph ph-sun icone-sol"></i>
+                    <i class="ph ph-moon icone-lua"></i>
+                </button>
+                <a class="botao2" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer">Fazer pedido</a>
+            </div>
+            <button class="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">☰</button>
+        </div>
+    </header>
+
+    <section class="page-head">
+        <div class="wrap">
+            <h2 class="diferencial">Bolos e <span>Doces</span></h2>
+            <p class="qualidade">Cada bolo é feito à mão, do seu jeito.</p>
+        </div>
+    </section>
+
+    <section class="secao menu" id="bolos-lista">
+        <div class="wrap">
+            <div class="tabs" id="tabs">
+                <button class="on" data-f="all">Todos</button><button data-f="trad">Tradicionais</button><button data-f="esp">Especiais</button><button data-f="com">Comemorações</button>
+            </div>
+            <div class="grid" id="grid">
+                <article class="card rv" data-c="esp"><div class="im"><img src="Imagens/card-drip.jpg" alt="Bolo rosa com ganache de chocolate, morangos e brigadeiros" loading="lazy"><span>Especiais</span></div><div class="tx"><div><h3>Drip cake de morango e brigadeiro</h3><p>Sob encomenda</p></div><a href="https://wa.me/5519994689917?text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%3A%20Drip%20cake%20de%20morango%20e%20brigadeiro" target="_blank" rel="noopener noreferrer">Encomendar</a></div></article>
+                <article class="card rv" data-c="trad"><div class="im"><img src="Imagens/card-chocolate.jpg" alt="Bolo de chocolate com raspas e morangos sobre prato branco" loading="lazy"><span>Tradicionais</span></div><div class="tx"><div><h3>Bolo de chocolate com morangos</h3><p>Sob encomenda</p></div><a href="https://wa.me/5519994689917?text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%3A%20Bolo%20de%20chocolate%20com%20morangos" target="_blank" rel="noopener noreferrer">Encomendar</a></div></article>
+                <article class="card rv" data-c="esp"><div class="im"><img src="Imagens/card-limao.jpg" alt="Bolo de coroa com cobertura cremosa, amoras e limão" loading="lazy"><span>Especiais</span></div><div class="tx"><div><h3>Bolo de limão com amoras</h3><p>Sob encomenda</p></div><a href="https://wa.me/5519994689917?text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%3A%20Bolo%20de%20lim%C3%A3o%20com%20amoras" target="_blank" rel="noopener noreferrer">Encomendar</a></div></article>
+                <article class="card rv" data-c="esp"><div class="im"><img src="Imagens/frutinhas.jpeg" alt="Bolo com frutas e laço dourado" loading="lazy"><span>Especiais</span></div><div class="tx"><div><h3>Bolo de frutas com laço dourado</h3><p>Sob encomenda</p></div><a href="https://wa.me/5519994689917?text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%3A%20Bolo%20de%20frutas%20com%20la%C3%A7o%20dourado" target="_blank" rel="noopener noreferrer">Encomendar</a></div></article>
+                <article class="card rv" data-c="trad"><div class="im"><img src="Imagens/preto.jpeg" alt="Bolo de chocolate com raspas e morangos" loading="lazy"><span>Tradicionais</span></div><div class="tx"><div><h3>Bolo de chocolate com raspas</h3><p>Sob encomenda</p></div><a href="https://wa.me/5519994689917?text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%3A%20Bolo%20de%20chocolate%20com%20raspas" target="_blank" rel="noopener noreferrer">Encomendar</a></div></article>
+                <article class="card rv" data-c="trad"><div class="im"><img src="Imagens/branco.jpeg" alt="Bolo branco com morangos e raspas de chocolate branco" loading="lazy"><span>Tradicionais</span></div><div class="tx"><div><h3>Bolo branco com morangos</h3><p>Sob encomenda</p></div><a href="https://wa.me/5519994689917?text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%3A%20Bolo%20branco%20com%20morangos" target="_blank" rel="noopener noreferrer">Encomendar</a></div></article>
+                <article class="card rv" data-c="com"><div class="im"><img src="Imagens/capivara.jpeg" alt="Bolo de chocolate com tema de capivaras" loading="lazy"><span>Comemorações</span></div><div class="tx"><div><h3>Bolo personalizado de capivaras</h3><p>Sob encomenda</p></div><a href="https://wa.me/5519994689917?text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%3A%20Bolo%20personalizado%20de%20capivaras" target="_blank" rel="noopener noreferrer">Encomendar</a></div></article>
+                <article class="card rv" data-c="com"><div class="im"><img src="Imagens/brasil.jpeg" alt="Bolo decorado com a bandeira do Brasil" loading="lazy"><span>Comemorações</span></div><div class="tx"><div><h3>Bolo do Brasil</h3><p>Sob encomenda</p></div><a href="https://wa.me/5519994689917?text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%3A%20Bolo%20do%20Brasil" target="_blank" rel="noopener noreferrer">Encomendar</a></div></article>
+                <article class="card rv" data-c="trad"><div class="im"><img src="Imagens/branquinho.jpeg" alt="Bolo branco decorado com chantilly e morangos" loading="lazy"><span>Tradicionais</span></div><div class="tx"><div><h3>Bolo de chantilly e morangos</h3><p>Sob encomenda</p></div><a href="https://wa.me/5519994689917?text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%3A%20Bolo%20de%20chantilly%20e%20morangos" target="_blank" rel="noopener noreferrer">Encomendar</a></div></article>
+                <article class="card rv" data-c="trad"><div class="im"><img src="Imagens/brancozinho.jpeg" alt="Bolo branco decorado com chantilly" loading="lazy"><span>Tradicionais</span></div><div class="tx"><div><h3>Bolo de chantilly e creme</h3><p>Sob encomenda</p></div><a href="https://wa.me/5519994689917?text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%3A%20Bolo%20de%20chantilly%20e%20creme" target="_blank" rel="noopener noreferrer">Encomendar</a></div></article>
+                <article class="card rv" data-c="com"><div class="im"><img src="Imagens/roxo.jpeg" alt="Bolo roxo decorado com chantilly" loading="lazy"><span>Comemorações</span></div><div class="tx"><div><h3>Bolo roxo de chantilly</h3><p>Sob encomenda</p></div><a href="https://wa.me/5519994689917?text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%3A%20Bolo%20roxo%20de%20chantilly" target="_blank" rel="noopener noreferrer">Encomendar</a></div></article>
+                <article class="card rv" data-c="esp"><div class="im"><img src="Imagens/Salgado.jpeg" alt="Bolo salgado decorado" loading="lazy"><span>Especiais</span></div><div class="tx"><div><h3>Bolo salgado</h3><p>Sob encomenda</p></div><a href="https://wa.me/5519994689917?text=Ol%C3%A1%21%20Gostaria%20de%20encomendar%3A%20Bolo%20salgado" target="_blank" rel="noopener noreferrer">Encomendar</a></div></article>
+                <div class="empty" id="empty" hidden>Novidades dessa categoria em breve.</div>
+            </div>
+        </div>
+    </section>
+    <section class="band" id="encomenda">
+        <div class="wrap">
+            <div class="kicker">Sua próxima celebração</div>
+            <h2>Vamos criar um bolo <span>feito para você?</span></h2>
+            <p>Gostou de algum bolo? Faça sua encomenda pelo WhatsApp.</p>
+            <a class="botao-link" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i> Fazer pedido</a>
+        </div>
+    </section>
+
+    <footer class="rodape" id="contato">
+        <div class="wrap">
+            <div class="rodape-cols">
+                <div>
+                    <h3>Gabi Bolos</h3>
+                    <p>Bolos e doces feitos à mão, com dedicação e muito carinho.</p>
+                </div>
+                <div>
+                    <h4>Navegação</h4>
+                    <a href="index.html">Início</a>
+                    <a href="cardapio.html">Cardápio</a>
+                    <a href="bolos.html">Bolos</a>
+                </div>
+                <div>
+                    <h4>Contato</h4>
+                    <a class="botao-link" href="https://wa.me/5519994689917" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i> Fale pelo WhatsApp</a>
+                </div>
+            </div>
+            <small>&copy; 2026 Gabi Bolos</small>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
